@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - Dental Health Care</title>
+  <meta name="description" content="Book your dental appointment online. Select your service, doctor, date, and time in a few easy steps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header-solid">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <i class="fas fa-tooth"></i>
+        <span>Dental HealthCare</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="appointment.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu-overlay"></div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Book Appointment</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><span>›</span><span>Book Appointment</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APPOINTMENT SECTION ===== -->
+  <section class="section appointment-section">
+    <div class="container">
+      <p class="section-subtitle animate-on-scroll">Book your appointment in just a few simple steps. Select your preferred service, doctor, date, and time.</p>
+
+      <!-- Step Indicator -->
+      <div class="steps-indicator animate-on-scroll">
+        <div class="step active">
+          <div class="step-circle">1</div>
+          <div class="step-label">Select Service</div>
+        </div>
+        <div class="step">
+          <div class="step-circle">2</div>
+          <div class="step-label">Date & Time</div>
+        </div>
+        <div class="step">
+          <div class="step-circle">3</div>
+          <div class="step-label">Patient Details</div>
+        </div>
+        <div class="step">
+          <div class="step-circle">4</div>
+          <div class="step-label">Confirmation</div>
+        </div>
+      </div>
+
+      <div class="appointment-card animate-on-scroll">
+
+        <!-- Step 1: Select Service/Doctor -->
+        <div class="step-panel" id="step-1" style="display:block;">
+          <h3 style="margin-bottom:8px;"><i class="fas fa-tooth text-secondary"></i> Select Service & Doctor</h3>
+          <p style="color:var(--text-muted); margin-bottom:24px;">Choose the dental service you need and your preferred doctor.</p>
+
+          <div class="form-group">
+            <label>Select Service <span class="required">*</span></label>
+            <select class="form-control" required id="serviceSelect">
+              <option value="">-- Choose a service --</option>
+              <option>General Dentistry</option>
+              <option>Aesthetic Dentistry</option>
+              <option>Implant Prosthodontics</option>
+              <option>Prosthodontics</option>
+              <option>Oral Medicine & Radiology</option>
+              <option>Smile Design</option>
+              <option>Full Mouth Rehabilitation</option>
+              <option>Root Canal Treatment</option>
+              <option>TMJ Disorders Management</option>
+              <option>Orthodontics</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Select Doctor <span class="required">*</span></label>
+            <select class="form-control" required id="doctorSelect">
+              <option value="">-- Choose a doctor --</option>
+              <option>Dr. Aarav Sharma - Aesthetic Dentistry (Indore)</option>
+              <option>Dr. Priya Verma - Smile Design Specialist (Indore)</option>
+              <option>Dr. Rohan Nair - Implant Prosthodontics (Ujjain)</option>
+              <option>Dr. Sneha Kapoor - Endodontics (Ujjain)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Select Location</label>
+            <select class="form-control">
+              <option value="">-- Choose a location --</option>
+              <option>Indore</option>
+              <option>Ujjain</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary btn-next" data-step="2">Next: Select Date & Time <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Step 2: Select Date & Time -->
+        <div class="step-panel" id="step-2" style="display:none;">
+          <h3 style="margin-bottom:8px;"><i class="fas fa-calendar-alt text-secondary"></i> Select Date & Time</h3>
+          <p style="color:var(--text-muted); margin-bottom:24px;">Choose your preferred appointment date and time slot.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date <span class="required">*</span></label>
+              <input type="date" class="form-control" required id="appointmentDate">
+            </div>
+            <div class="form-group">
+              <label>Preferred Time <span class="required">*</span></label>
+              <select class="form-control" required id="appointmentTime">
+                <option value="">-- Select time slot --</option>
+                <option>09:00 AM - 10:00 AM</option>
+                <option>10:00 AM - 11:00 AM</option>
+                <option>11:00 AM - 12:00 PM</option>
+                <option>12:00 PM - 01:00 PM</option>
+                <option>02:00 PM - 03:00 PM</option>
+                <option>03:00 PM - 04:00 PM</option>
+                <option>04:00 PM - 05:00 PM</option>
+                <option>05:00 PM - 06:00 PM</option>
+                <option>06:00 PM - 07:00 PM</option>
+                <option>07:00 PM - 08:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Appointment Type</label>
+            <select class="form-control">
+              <option>First Consultation (Free)</option>
+              <option>Follow-up Visit</option>
+              <option>Emergency Appointment</option>
+              <option>Procedure Appointment</option>
+            </select>
+          </div>
+
+          <div class="card" style="background:var(--light-bg); padding:16px; margin-bottom:20px;">
+            <p style="font-size:14px;"><i class="fas fa-info-circle text-secondary"></i> <strong>Note:</strong> First consultation is free. Sunday slots are available from 10:00 AM to 5:00 PM only.</p>
+          </div>
+
+          <div style="display:flex; gap:12px;">
+            <button class="btn btn-secondary" data-step="1"><i class="fas fa-arrow-left"></i> Back</button>
+            <button class="btn btn-primary btn-next" data-step="3">Next: Patient Details <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Step 3: Enter Patient Details -->
+        <div class="step-panel" id="step-3" style="display:none;">
+          <h3 style="margin-bottom:8px;"><i class="fas fa-user text-secondary"></i> Patient Details</h3>
+          <p style="color:var(--text-muted); margin-bottom:24px;">Please provide your personal information for the appointment.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name <span class="required">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number <span class="required">*</span></label>
+              <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address <span class="required">*</span></label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+              <label>Date of Birth</label>
+              <input type="date" class="form-control" id="dob">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Gender</label>
+              <select class="form-control">
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Captcha Verification <span class="required">*</span></label>
+              <div class="captcha-box">
+                <div class="captcha-display"></div>
+                <button type="button" class="captcha-refresh"><i class="fas fa-redo"></i></button>
+                <input type="text" class="form-control captcha-input" placeholder="Answer" style="flex:1; max-width:200px;" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Additional Notes</label>
+            <textarea class="form-control" placeholder="Any specific concerns, allergies, or medical conditions we should know about..." style="min-height:80px;"></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" class="consent-checkbox" id="consent-appointment" required>
+            <label for="consent-appointment">I declare that the information provided above is correct. I would like to receive communication about Dental Health Care services.</label>
+          </div>
+
+          <div style="display:flex; gap:12px;">
+            <button class="btn btn-secondary" data-step="2"><i class="fas fa-arrow-left"></i> Back</button>
+            <button class="btn btn-primary btn-next" data-step="4">Confirm Appointment <i class="fas fa-check"></i></button>
+          </div>
+        </div>
+
+        <!-- Step 4: Confirmation -->
+        <div class="step-panel" id="step-4" style="display:none;">
+          <div class="confirmation-box">
+            <div class="check-icon"><i class="fas fa-check"></i></div>
+            <h2>Appointment Confirmed!</h2>
+            <p style="color:var(--text-muted); margin-bottom:8px;">Your appointment has been successfully booked. We've sent a confirmation to your email and phone.</p>
+            <p style="color:var(--secondary); font-weight:600; margin-bottom:24px;">Reference ID: DHC-2026-<span id="refId"></span></p>
+
+            <div class="confirmation-details">
+              <p><strong>Service:</strong> <span id="confirmService">--</span></p>
+              <p><strong>Doctor:</strong> <span id="confirmDoctor">--</span></p>
+              <p><strong>Date:</strong> <span id="confirmDate">--</span></p>
+              <p><strong>Time:</strong> <span id="confirmTime">--</span></p>
+              <p><strong>Patient:</strong> <span id="confirmName">--</span></p>
+              <p><strong>Phone:</strong> <span id="confirmPhone">--</span></p>
+              <p><strong>Email:</strong> <span id="confirmEmail">--</span></p>
+            </div>
+
+            <div class="card" style="background:var(--light-bg); padding:16px; margin-bottom:20px;">
+              <p style="font-size:14px;"><i class="fas fa-info-circle text-secondary"></i> Please arrive 15 minutes before your appointment time. Bring a valid ID proof and any previous dental records.</p>
+            </div>
+
+            <div style="display:flex; gap:12px; justify-content:center;">
+              <a href="index.html" class="btn btn-secondary">Back to Home</a>
+              <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY BOOK WITH US ===== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Why Book With Us?</h2>
+      <p class="section-subtitle animate-on-scroll">Experience the best dental care with our patient-first approach.</p>
+      <div class="features-grid">
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-gift"></i></div>
+          <h4>Free Consultation</h4>
+          <p>Your first consultation is absolutely free. Get expert advice without any cost.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-clock"></i></div>
+          <h4>Flexible Timing</h4>
+          <p>Choose from multiple time slots that fit your schedule, including weekends.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-user-md"></i></div>
+          <h4>Expert Doctors</h4>
+          <p>Get treated by highly qualified and experienced dental specialists.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-bell"></i></div>
+          <h4>Instant Confirmation</h4>
+          <p>Get immediate confirmation with all details sent to your email and phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span>Dental</span><span>HealthCare</span></div>
+          <p class="footer-tagline">Your smile is our priority. We provide world-class dental care with a patient-first approach.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Us</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i> +91 9667353232</li>
+            <li><i class="fas fa-phone"></i> 1800-309-3232</li>
+            <li><i class="fas fa-envelope"></i> care@dentalhealthcare.in</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Working Hours</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sunday: 10:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>copyright@2026 hanvix.infotech</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919667353232" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+  <!-- Accessibility Controls -->
+  <button class="accessibility-toggle" aria-label="Accessibility options">
+    <i class="fas fa-universal-access"></i>
+  </button>
+  <div class="accessibility-panel">
+    <button class="accessibility-btn" data-fontsize-btn="small" title="Small font" aria-label="Small font size">A-</button>
+    <button class="accessibility-btn active" data-fontsize-btn="normal" title="Normal font" aria-label="Normal font size">A</button>
+    <button class="accessibility-btn" data-fontsize-btn="large" title="Large font" aria-label="Large font size">A+</button>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Fill confirmation details when reaching step 4
+    document.querySelector('[data-step="4"]').addEventListener('click', function() {
+      var service = document.getElementById('serviceSelect');
+      var doctor = document.getElementById('doctorSelect');
+      var date = document.getElementById('appointmentDate');
+      var time = document.getElementById('appointmentTime');
+      var nameInput = document.querySelector('#step-3 input[type="text"]');
+      var phoneInput = document.querySelector('#step-3 input[type="tel"]');
+      var emailInput = document.querySelector('#step-3 input[type="email"]');
+
+      document.getElementById('confirmService').textContent = service.value || 'General Consultation';
+      document.getElementById('confirmDoctor').textContent = doctor.value || 'Any Available Doctor';
+      document.getElementById('confirmDate').textContent = date.value ? new Date(date.value).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }) : 'To be confirmed';
+      document.getElementById('confirmTime').textContent = time.value || 'To be confirmed';
+      document.getElementById('confirmName').textContent = nameInput ? nameInput.value : '--';
+      document.getElementById('confirmPhone').textContent = phoneInput ? phoneInput.value : '--';
+      document.getElementById('confirmEmail').textContent = emailInput ? emailInput.value : '--';
+      document.getElementById('refId').textContent = Math.floor(100000 + Math.random() * 900000);
+    });
+  </script>
+</body>
+</html>

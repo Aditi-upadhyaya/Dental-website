@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Doctor Profile | Dental Health Care</title>
+  <meta name="description" id="pageMeta" content="Book your free consultation with our expert dental professionals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header-solid">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <i class="fas fa-tooth"></i>
+        <span>Dental HealthCare</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="appointment.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu-overlay"></div>
+
+  <!-- ===== DOCTOR PROFILE HEADER ===== -->
+  <section class="doctor-profile-header">
+    <div class="container">
+      <div class="breadcrumb" style="justify-content:flex-start; margin-bottom:24px;">
+        <a href="index.html">Home</a><span>›</span>
+        <a href="doctors.html">Doctors</a><span>›</span>
+        <span id="breadcrumbName">Doctor</span>
+      </div>
+      <div class="doctor-profile-content">
+        <div class="animate-on-scroll">
+          <div class="profile-image-large"><img id="doctorImage" src="" alt="" style="width:100%; height:100%; object-fit:cover; border-radius:20px;"></div>
+          <div class="profile-stat-box">
+            <div class="number" id="doctorStatNumber">100000+</div>
+            <div class="label" id="doctorStatLabel">Cases Consulted And Treated</div>
+          </div>
+        </div>
+        <div class="profile-info animate-on-scroll">
+          <h1 id="doctorName">Doctor Name</h1>
+          <p class="specialization" id="doctorSpecialty">Specialty</p>
+
+          <div class="info-block">
+            <h4><i class="fas fa-graduation-cap text-secondary"></i> Qualifications</h4>
+            <p id="doctorQualifications">Qualifications</p>
+          </div>
+
+          <div class="info-block">
+            <h4><i class="fas fa-award text-secondary"></i> Achievements</h4>
+            <p id="doctorAchievements">Achievements</p>
+          </div>
+
+          <div class="info-block">
+            <h4><i class="fas fa-user-md text-secondary"></i> About</h4>
+            <div id="doctorAbout"></div>
+          </div>
+
+          <div class="info-block">
+            <h4><i class="fas fa-star text-secondary"></i> Expertise</h4>
+            <div class="expertise-tags" style="justify-content:flex-start;" id="doctorExpertise"></div>
+          </div>
+
+          <div class="info-block">
+            <h4><i class="fas fa-map-marker-alt text-secondary"></i> Location & Availability</h4>
+            <p id="doctorLocation"></p>
+            <p id="doctorAvailability"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOK APPOINTMENT SECTION ===== -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="booking-section animate-on-scroll">
+        <h3 id="bookingTitle">Book Appointment</h3>
+        <p>Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+
+        <div class="form-success" style="display:none; background:#e8f5e9; border-radius:8px; padding:16px; margin-bottom:20px; color:#27ae60; font-weight:600;">
+          <i class="fas fa-check-circle"></i> Thank you! Your appointment request has been submitted. We will contact you shortly to confirm.
+        </div>
+
+        <form data-form>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name <span class="required">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone <span class="required">*</span></label>
+              <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email <span class="required">*</span></label>
+            <input type="email" class="form-control" placeholder="Enter your email address" required>
+          </div>
+
+          <div class="form-group">
+            <label>Captcha Verification <span class="required">*</span></label>
+            <div class="captcha-box">
+              <div class="captcha-display"></div>
+              <button type="button" class="captcha-refresh"><i class="fas fa-redo"></i></button>
+              <input type="text" class="form-control captcha-input" placeholder="Enter the answer" style="flex:1; max-width:200px;" required>
+            </div>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" class="consent-checkbox" id="consent-profile">
+            <label for="consent-profile">I declare that the information provided above is correct. I would like to receive communication about Dental Health Care services.</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Book a Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RELATED SERVICES ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Related Services</h2>
+      <p class="section-subtitle animate-on-scroll" id="servicesSubtitle">Services offered by this doctor</p>
+      <div class="services-grid" id="relatedServices"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span>Dental</span><span>HealthCare</span></div>
+          <p class="footer-tagline">Your smile is our priority. We provide world-class dental care with a patient-first approach.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Us</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i> <a href="tel:+919667353232" class="click-to-call">+91 9667353232</a></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:18003093232" class="click-to-call">1800-309-3232</a></li>
+            <li><i class="fas fa-envelope"></i> care@dentalhealthcare.in</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Working Hours</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sunday: 10:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>copyright@2026 hanvix.infotech</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919667353232" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Accessibility Controls -->
+  <button class="accessibility-toggle" aria-label="Accessibility options">
+    <i class="fas fa-universal-access"></i>
+  </button>
+  <div class="accessibility-panel">
+    <button class="accessibility-btn" data-fontsize-btn="small" title="Small font" aria-label="Small font size">A-</button>
+    <button class="accessibility-btn active" data-fontsize-btn="normal" title="Normal font" aria-label="Normal font size">A</button>
+    <button class="accessibility-btn" data-fontsize-btn="large" title="Large font" aria-label="Large font size">A+</button>
+  </div>
+
+  <script src="js/main.js"></script>
+
+  <!-- Doctor Profile Data & Dynamic Loading -->
+  <script>
+  (function() {
+    var doctors = {
+      'aarav-sharma': {
+        name: 'Dr. Aarav Sharma',
+        image: 'images/doctors/dr-aarav-sharma.jpg',
+        specialty: 'BDS, MDS - Aesthetic Dentistry Specialist',
+        qualifications: 'BDS, MDS (Aesthetic Dentistry), Fellowship in Advanced Smile Design',
+        achievements: 'Member of Dental Council of India; Fellowship in Aesthetic Dentistry; Post Graduation in Dental Marketing; Best Aesthetic Dentist Award 2024',
+        about: [
+          'Dr. Aarav Sharma is a renowned Aesthetic Dentistry specialist with over 15 years of experience in transforming smiles. He completed his BDS and MDS from premier dental institutions and has pursued advanced training in aesthetic dentistry from international academies.',
+          'With a keen eye for detail and a passion for creating beautiful smiles, Dr. Sharma has successfully treated over 100,000 patients. He specializes in digital smile design, veneers, teeth whitening, and complete smile makeovers. His patient-centric approach ensures that every treatment plan is customized to the individual\'s facial features and aesthetic goals.',
+          'Dr. Sharma regularly attends international dental conferences and workshops to stay updated with the latest advancements in aesthetic dentistry. He is also a faculty member at several dental institutions and has published numerous research papers in leading dental journals.'
+        ],
+        expertise: ['Smile Design', 'Veneers', 'Teeth Whitening', 'Bonding', 'Aesthetic Makeover', 'Digital Dentistry'],
+        location: '<strong>Clinic:</strong> Dental Health Care, Vijay Nagar, Indore, Madhya Pradesh',
+        availability: '<strong>Availability:</strong> Mon - Fri: 10:00 AM - 7:00 PM | Sat: 10:00 AM - 4:00 PM',
+        statNumber: '100,000+',
+        statLabel: 'Cases Consulted And Treated For General Dentistry Like Scaling',
+        services: [
+          { icon: 'fa-teeth-open', title: 'Aesthetic Dentistry', desc: 'Teeth whitening, veneers, bonding, and smile makeovers to enhance your natural beauty.' },
+          { icon: 'fa-magic', title: 'Smile Design', desc: 'Advanced digital smile design technology to create your perfect, confident smile.' },
+          { icon: 'fa-teeth', title: 'General Dentistry', desc: 'Routine check-ups, scaling, polishing, and preventive care for optimal oral health.' }
+        ]
+      },
+      'priya-verma': {
+        name: 'Dr. Priya Verma',
+        image: 'images/doctors/dr-priya-verma.jpg',
+        specialty: 'BDS, MDS - Smile Design Specialist',
+        qualifications: 'BDS, MDS (Prosthodontics), Certification in Digital Smile Design',
+        achievements: 'Gold Medalist in Prosthodontics; Certified Digital Smile Designer; Member of Indian Prosthodontic Society; Best Smile Makeover Award 2023',
+        about: [
+          'Dr. Priya Verma is a highly skilled Smile Design Specialist with over 12 years of experience in creating stunning smile transformations. She graduated with a gold medal in Prosthodontics and has completed advanced certifications in digital smile design from renowned international institutions.',
+          'Dr. Verma combines artistic vision with dental expertise to design smiles that are both beautiful and functional. She specializes in full smile makeovers, porcelain veneers, and digital smile planning. Her meticulous attention to detail and understanding of facial aesthetics sets her apart in the field of cosmetic dentistry.',
+          'She is passionate about continuing education and regularly attends workshops on the latest smile design techniques. Dr. Verma has been featured in several dental magazines for her innovative approach to aesthetic rehabilitation.'
+        ],
+        expertise: ['Smile Design', 'Porcelain Veneers', 'Digital Smile Planning', 'Full Mouth Rehabilitation', 'Aesthetic Crowns', 'Teeth Whitening'],
+        location: '<strong>Clinic:</strong> Dental Health Care, Vijay Nagar, Indore, Madhya Pradesh',
+        availability: '<strong>Availability:</strong> Mon - Fri: 9:00 AM - 6:00 PM | Sat: 9:00 AM - 2:00 PM',
+        statNumber: '75,000+',
+        statLabel: 'Smile Transformations & Aesthetic Cases Completed',
+        services: [
+          { icon: 'fa-magic', title: 'Smile Design', desc: 'Custom smile makeovers using advanced digital planning and artistic precision.' },
+          { icon: 'fa-teeth', title: 'Porcelain Veneers', desc: 'Ultra-thin porcelain shells for a flawless, natural-looking smile.' },
+          { icon: 'fa-star', title: 'Teeth Whitening', desc: 'Professional whitening treatments for a brighter, confident smile.' }
+        ]
+      },
+      'rohan-nair': {
+        name: 'Dr. Rohan Nair',
+        image: 'images/doctors/dr-rohan-nair.jpg',
+        specialty: 'BDS, MDS - Implant Prosthodontics Specialist',
+        qualifications: 'BDS, MDS (Prosthodontics & Implantology), Fellowship in Advanced Implant Surgery',
+        achievements: 'Fellow of International Congress of Oral Implantologists; 5000+ successful implant placements; Guest Lecturer at National Dental Colleges; Best Implantologist Award 2024',
+        about: [
+          'Dr. Rohan Nair is a leading Implant Prosthodontics specialist with over 18 years of experience in dental implant surgery and rehabilitation. He has placed over 5,000 dental implants with an exceptional success rate, making him one of the most experienced implantologists in the region.',
+          'Dr. Nair specializes in complex cases including full-mouth rehabilitation, All-on-4 implants, zygomatic implants, and immediate loading protocols. He uses cutting-edge 3D imaging and guided surgery techniques to ensure precise implant placement and optimal outcomes for his patients.',
+          'He is a sought-after speaker at national and international implantology conferences and serves as a mentor to young dental professionals. Dr. Nair\'s commitment to excellence and patient safety has earned him recognition as one of the top implant specialists in Madhya Pradesh.'
+        ],
+        expertise: ['Dental Implants', 'All-on-4', 'Full Mouth Rehabilitation', 'Zygomatic Implants', 'Guided Surgery', 'Bone Grafting'],
+        location: '<strong>Clinic:</strong> Dental Health Care, Mahakal Area, Ujjain, Madhya Pradesh',
+        availability: '<strong>Availability:</strong> Mon - Sat: 9:00 AM - 7:00 PM',
+        statNumber: '5,000+',
+        statLabel: 'Dental Implants Successfully Placed',
+        services: [
+          { icon: 'fa-tooth', title: 'Dental Implants', desc: 'Permanent tooth replacement with state-of-the-art titanium implants.' },
+          { icon: 'fa-teeth', title: 'Full Mouth Rehabilitation', desc: 'Complete oral reconstruction using implants and prosthetics.' },
+          { icon: 'fa-x-ray', title: 'Guided Implant Surgery', desc: '3D-guided precision surgery for optimal implant placement.' }
+        ]
+      },
+      'sneha-kapoor': {
+        name: 'Dr. Sneha Kapoor',
+        image: 'images/doctors/dr-sneha-kapoor.jpg',
+        specialty: 'BDS, MDS - Endodontics (Root Canal Specialist)',
+        qualifications: 'BDS, MDS (Conservative Dentistry & Endodontics), Certification in Rotary Endodontics',
+        achievements: 'Member of Indian Endodontic Society; Certified in Single-Sitting RCT; Expert in Microscopic Endodontics; Best Endodontist Award 2023',
+        about: [
+          'Dr. Sneha Kapoor is a dedicated Endodontics specialist with over 10 years of experience in root canal treatments and tooth preservation. She has mastered advanced endodontic techniques including single-sitting root canals, rotary endodontics, and microscopic endodontic surgery.',
+          'Dr. Kapoor is known for her gentle approach and ability to make root canal treatments virtually painless. She uses the latest rotary instruments and dental microscopes to ensure precise, efficient, and comfortable treatments. Her patients consistently praise her calming demeanor and thorough explanations of every procedure.',
+          'She is passionate about saving natural teeth whenever possible and stays current with the latest advancements in endodontic materials and techniques. Dr. Kapoor also conducts workshops on advanced endodontic procedures for dental professionals across the region.'
+        ],
+        expertise: ['Root Canal Treatment', 'Single-Sitting RCT', 'Rotary Endodontics', 'Microscopic Endodontics', 'Retreatment', 'Tooth Preservation'],
+        location: '<strong>Clinic:</strong> Dental Health Care, Mahakal Area, Ujjain, Madhya Pradesh',
+        availability: '<strong>Availability:</strong> Mon - Fri: 10:00 AM - 6:00 PM | Sat: 10:00 AM - 3:00 PM',
+        statNumber: '50,000+',
+        statLabel: 'Root Canal Treatments Successfully Completed',
+        services: [
+          { icon: 'fa-tooth', title: 'Root Canal Treatment', desc: 'Painless, single-sitting root canal procedures using advanced rotary technology.' },
+          { icon: 'fa-microscope', title: 'Microscopic Endodontics', desc: 'Precision treatments using dental microscopes for complex cases.' },
+          { icon: 'fa-shield-alt', title: 'Tooth Preservation', desc: 'Conservative approach to save natural teeth whenever possible.' }
+        ]
+      }
+    };
+
+    // Get doctor from URL parameter
+    var params = new URLSearchParams(window.location.search);
+    var doctorKey = params.get('doctor') || 'aarav-sharma';
+    var doctor = doctors[doctorKey] || doctors['aarav-sharma'];
+
+    // Update page title and meta
+    document.getElementById('pageTitle').textContent = doctor.name + ' - Doctor Profile | Dental Health Care';
+    document.getElementById('pageMeta').content = doctor.name + ' - ' + doctor.specialty + '. Book your free consultation today.';
+
+    // Update breadcrumb
+    document.getElementById('breadcrumbName').textContent = doctor.name;
+
+    // Update profile image
+    var img = document.getElementById('doctorImage');
+    img.src = doctor.image;
+    img.alt = doctor.name;
+
+    // Update text content
+    document.getElementById('doctorName').textContent = doctor.name;
+    document.getElementById('doctorSpecialty').textContent = doctor.specialty;
+    document.getElementById('doctorQualifications').textContent = doctor.qualifications;
+    document.getElementById('doctorAchievements').textContent = doctor.achievements;
+    document.getElementById('doctorStatNumber').textContent = doctor.statNumber;
+    document.getElementById('doctorStatLabel').textContent = doctor.statLabel;
+
+    // Update about paragraphs
+    var aboutDiv = document.getElementById('doctorAbout');
+    aboutDiv.innerHTML = '';
+    doctor.about.forEach(function(para, i) {
+      var p = document.createElement('p');
+      p.textContent = para;
+      if (i > 0) p.style.marginTop = '8px';
+      aboutDiv.appendChild(p);
+    });
+
+    // Update expertise tags
+    var expertiseDiv = document.getElementById('doctorExpertise');
+    expertiseDiv.innerHTML = '';
+    doctor.expertise.forEach(function(tag) {
+      var span = document.createElement('span');
+      span.className = 'expertise-tag';
+      span.textContent = tag;
+      expertiseDiv.appendChild(span);
+    });
+
+    // Update location
+    document.getElementById('doctorLocation').innerHTML = doctor.location;
+    document.getElementById('doctorAvailability').innerHTML = doctor.availability;
+
+    // Update booking title
+    document.getElementById('bookingTitle').textContent = 'Book Appointment with ' + doctor.name;
+
+    // Update services subtitle
+    document.getElementById('servicesSubtitle').textContent = 'Services offered by ' + doctor.name;
+
+    // Update related services
+    var servicesDiv = document.getElementById('relatedServices');
+    servicesDiv.innerHTML = '';
+    doctor.services.forEach(function(svc) {
+      var card = document.createElement('div');
+      card.className = 'card service-card animate-on-scroll';
+      card.innerHTML = '<div class="card-icon"><i class="fas ' + svc.icon + '"></i></div>' +
+        '<h4>' + svc.title + '</h4>' +
+        '<p>' + svc.desc + '</p>' +
+        '<a href="services.html" class="btn btn-secondary btn-sm mt-2">Learn More</a>';
+      servicesDiv.appendChild(card);
+    });
+  })();
+  </script>
+</body>
+</html>

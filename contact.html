@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Dental Health Care</title>
+  <meta name="description" content="Get in touch with Dental Health Care. Call us, email us, or visit our clinics across India. We're here to help with your dental needs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header-solid">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <i class="fas fa-tooth"></i>
+        <span>Dental HealthCare</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="appointment.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu-overlay"></div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><span>›</span><span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT INFO COLUMNS ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Get in Touch</h2>
+      <p class="section-subtitle animate-on-scroll">We're here to help. Reach out to us through any of the following channels.</p>
+      <div class="contact-info-grid">
+        <div class="contact-info-card animate-on-scroll">
+          <i class="fas fa-phone"></i>
+          <h4>Indore (Vijay Nagar)</h4>
+          <p>+91 9667353232</p>
+          <small style="color:var(--text-muted);">Mon - Sat, 9 AM - 8 PM</small>
+        </div>
+        <div class="contact-info-card animate-on-scroll">
+          <i class="fas fa-phone"></i>
+          <h4>Ujjain (Mahakal Area)</h4>
+          <p>+91 9393553232</p>
+          <small style="color:var(--text-muted);">Mon - Sat, 9 AM - 8 PM</small>
+        </div>
+        <div class="contact-info-card animate-on-scroll">
+          <i class="fas fa-headset"></i>
+          <h4>Toll Free Number</h4>
+          <p>1800-309-3232</p>
+          <small style="color:var(--text-muted);">Available 24/7</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM & MAP ===== -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="animate-on-scroll">
+          <h2 style="margin-bottom:8px;">Send Us a Message</h2>
+          <p style="margin-bottom:24px; color:var(--text-muted);">Fill out the form below and we'll get back to you as soon as possible.</p>
+
+          <div class="form-success" style="display:none; background:#e8f5e9; border-radius:8px; padding:16px; margin-bottom:20px; color:#27ae60; font-weight:600;">
+            <i class="fas fa-check-circle"></i> Thank you for reaching out! We'll get back to you shortly.
+          </div>
+
+          <form data-form>
+            <div class="form-group">
+              <label>Name <span class="required">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone <span class="required">*</span></label>
+                <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+              </div>
+              <div class="form-group">
+                <label>Email <span class="required">*</span></label>
+                <input type="email" class="form-control" placeholder="Enter your email" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea class="form-control" placeholder="Tell us how we can help you..."></textarea>
+            </div>
+            <div class="form-group">
+              <label>Captcha Verification <span class="required">*</span></label>
+              <div class="captcha-box">
+                <div class="captcha-display"></div>
+                <button type="button" class="captcha-refresh"><i class="fas fa-redo"></i></button>
+                <input type="text" class="form-control captcha-input" placeholder="Answer" style="flex:1; max-width:200px;" required>
+              </div>
+            </div>
+            <div class="checkbox-group">
+              <input type="checkbox" class="consent-checkbox" id="consent-contact">
+              <label for="consent-contact">I declare that the information provided above is correct. I would like to receive communication about Dental Health Care services.</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Submit Message</button>
+          </form>
+        </div>
+
+        <!-- Map & Quick Contact -->
+        <div class="animate-on-scroll">
+          <h2 style="margin-bottom:8px;">Find Us</h2>
+          <p style="margin-bottom:24px; color:var(--text-muted);">Visit any of our clinics across India. Click a location tab to view on the map.</p>
+          
+          <!-- Interactive Map with Tabs -->
+          <div class="map-tabs" id="locationTabs">
+            <button class="map-tab active" data-map="indore">Indore</button>
+            <button class="map-tab" data-map="ujjain">Ujjain</button>
+          </div>
+          <div class="map-container-large mb-3" id="mapContainer">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.075!2d77.2090!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347e62be%3A0x52c2b7494e204dce!2sConnaught+Place!5e0!3m2!1sen!2sin!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" id="mapFrame"></iframe>
+          </div>
+
+          <div class="card" style="padding:24px;">
+            <h4 style="margin-bottom:16px;"><i class="fas fa-map-marker-alt text-secondary"></i> Our Locations</h4>
+            <div style="margin-bottom:16px;">
+              <p><strong>Indore (HQ)</strong></p>
+              <p style="font-size:14px; color:var(--text-muted);">Indore (Vijay Nagar), Madhya Pradesh<br>
+                <a href="tel:+919667353232" class="click-to-call"><i class="fas fa-phone"></i> +91 9667353232</a>
+              </p>
+            </div>
+            <div>
+              <p><strong>Ujjain</strong></p>
+              <p style="font-size:14px; color:var(--text-muted);">Ujjain (Mahakal Area), Madhya Pradesh<br>
+                <a href="tel:+919393553232" class="click-to-call"><i class="fas fa-phone"></i> +91 9393553232</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="card mt-3" style="padding:24px; background:linear-gradient(135deg, var(--primary), var(--secondary));">
+            <h4 style="color:var(--white); margin-bottom:12px;"><i class="fas fa-clock"></i> Working Hours</h4>
+            <p style="color:rgba(255,255,255,0.9); font-size:14px; margin-bottom:4px;">Monday - Saturday: 9:00 AM - 8:00 PM</p>
+            <p style="color:rgba(255,255,255,0.9); font-size:14px;">Sunday: 10:00 AM - 5:00 PM</p>
+          </div>
+
+          <div class="card mt-3" style="padding:24px;">
+            <h4 style="margin-bottom:12px;"><i class="fas fa-bolt text-secondary"></i> Quick Contact</h4>
+            <a href="tel:18003093232" class="btn btn-primary btn-block mb-2"><i class="fas fa-phone"></i> Call: 1800-309-3232</a>
+            <a href="mailto:care@dentalhealthcare.in" class="btn btn-secondary btn-block"><i class="fas fa-envelope"></i> Email Us</a>
+            <div class="social-icons" style="justify-content:center; margin-top:16px;">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ALL CLINIC LOCATIONS ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">Our Clinic Locations</h2>
+      <p class="section-subtitle animate-on-scroll">Visit any of our state-of-the-art dental clinics across India. Each location offers the same world-class care.</p>
+      <div class="locations-grid">
+        <div class="location-card animate-on-scroll">
+          <div class="location-card-image">
+            <span class="location-card-badge">HQ</span>
+            <img src="images/clinics/indore-clinic.jpg" alt="Indore Clinic" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="location-card-body">
+            <h4><i class="fas fa-map-marker-alt text-secondary"></i> Indore (Vijay Nagar)</h4>
+            <p><i class="fas fa-location-arrow"></i> Indore (Vijay Nagar), Madhya Pradesh</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+919667353232" class="click-to-call">+91 9667353232</a></p>
+            <p><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM | Sun: 10AM-5PM</p>
+            <div class="location-card-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Indore+Madhya+Pradesh" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-directions"></i> Get Directions</a>
+              <a href="appointment.html" class="btn btn-secondary btn-sm"><i class="fas fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </div>
+        <div class="location-card animate-on-scroll">
+          <div class="location-card-image">
+            <img src="images/clinics/ujjain-clinic.jpg" alt="Ujjain Clinic" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="location-card-body">
+            <h4><i class="fas fa-map-marker-alt text-secondary"></i> Ujjain (Mahakal Area)</h4>
+            <p><i class="fas fa-location-arrow"></i> Ujjain (Mahakal Area), Madhya Pradesh</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+919393553232" class="click-to-call">+91 9393553232</a></p>
+            <p><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM | Sun: 10AM-5PM</p>
+            <div class="location-card-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Ujjain+Madhya+Pradesh" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-directions"></i> Get Directions</a>
+              <a href="appointment.html" class="btn btn-secondary btn-sm"><i class="fas fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="animate-on-scroll">Ready to Get Started?</h2>
+      <p class="animate-on-scroll">Book your free consultation today and take the first step towards a healthy, beautiful smile.</p>
+      <a href="appointment.html" class="btn btn-white animate-on-scroll"><i class="fas fa-calendar-check"></i> Book a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- Map Tab Switching Script -->
+  <script>
+    var mapLocations = {
+      indore: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.075!2d75.8577!3d22.7196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b7f4f1f%3A0x3d4b4c8e9b6e1e0!2sIndore!5e0!3m2!1sen!2sin!4v1234567890',
+      ujjain: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.075!2d75.7691!3d23.1793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396375d40b0f15f7%3A0x64b68e9b7e1a8f0!2sUjjain!5e0!3m2!1sen!2sin!4v1234567890'
+    };
+    document.querySelectorAll('#locationTabs .map-tab').forEach(function(tab) {
+      tab.addEventListener('click', function() {
+        document.querySelectorAll('#locationTabs .map-tab').forEach(function(t) { t.classList.remove('active'); });
+        tab.classList.add('active');
+        var loc = tab.getAttribute('data-map');
+        var frame = document.getElementById('mapFrame');
+        if (frame && mapLocations[loc]) {
+          frame.src = mapLocations[loc];
+        }
+      });
+    });
+  </script>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span>Dental</span><span>HealthCare</span></div>
+          <p class="footer-tagline">Your smile is our priority. We provide world-class dental care with a patient-first approach.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Us</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i> +91 9667353232</li>
+            <li><i class="fas fa-phone"></i> 1800-309-3232</li>
+            <li><i class="fas fa-envelope"></i> care@dentalhealthcare.in</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Working Hours</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sunday: 10:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>copyright@2026 hanvix.infotech</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919667353232" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+  <!-- Accessibility Controls -->
+  <button class="accessibility-toggle" aria-label="Accessibility options">
+    <i class="fas fa-universal-access"></i>
+  </button>
+  <div class="accessibility-panel">
+    <button class="accessibility-btn" data-fontsize-btn="small" title="Small font" aria-label="Small font size">A-</button>
+    <button class="accessibility-btn active" data-fontsize-btn="normal" title="Normal font" aria-label="Normal font size">A</button>
+    <button class="accessibility-btn" data-fontsize-btn="large" title="Large font" aria-label="Large font size">A+</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

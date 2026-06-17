@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Health Care - Your Smile, Our Priority</title>
+  <meta name="description" content="Experience world-class dental care with our team of expert professionals. Advanced technology & patient-first approach.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <i class="fas fa-tooth"></i>
+        <span>Dental HealthCare</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="appointment.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu-overlay"></div>
+
+  <!-- ===== HERO SECTION (Video + Particles) ===== -->
+  <section class="hero">
+    <div class="hero-video-bg">
+      <div class="hero-video-fallback"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <canvas id="particle-canvas"></canvas>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fas fa-tooth"></i> Trusted Dental Care
+          </div>
+          <h1>Your Smile, <span class="highlight">Our Priority</span></h1>
+          <p class="typing-text">Experience world-class dental care with our team of expert professionals. Advanced technology & patient-first approach.</p>
+          <div class="hero-buttons">
+            <a href="appointment.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+            <a href="services.html" class="btn btn-secondary">Explore Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="number" data-counter="24" data-suffix="+">24+</span>
+              <span class="label">Years Experience</span>
+            </div>
+            <div class="hero-stat">
+              <span class="number" data-counter="100" data-suffix="k+">100k+</span>
+              <span class="label">Happy Patients</span>
+            </div>
+            <div class="hero-stat">
+              <span class="number">99.9%</span>
+              <span class="label">Success Rate</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-tooth-glow">
+            <svg width="450" height="450" viewBox="0 0 450 450" xmlns="http://www.w3.org/2000/svg">
+              <path d="M225 100 C 170 100, 130 140, 130 195 C 130 245, 150 280, 158 330 C 163 360, 175 390, 200 390 C 218 390, 218 350, 225 320 C 232 350, 232 390, 250 390 C 275 390, 287 360, 292 330 C 300 280, 320 245, 320 195 C 320 140, 280 100, 225 100 Z" fill="#FFFFFF" opacity="0.95"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL PROOF BAR ===== -->
+  <section class="social-proof">
+    <div class="container">
+      <div class="social-proof-bar">
+        <div class="visitor-counter">
+          <span class="live-dot"></span>
+          <div>
+            <div class="count"><span class="visitor-count">1,742</span> visitors online</div>
+            <div class="label">Real-time visitor count</div>
+          </div>
+        </div>
+        <div class="reviews-ticker" style="max-width:500px;">
+          <div class="reviews-ticker-track">
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Amazing experience!" - Rahul K. <small>Smile Design</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Painless RCT!" - Anita S. <small>Root Canal</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Best dental clinic!" - Vikram M. <small>Implants</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Highly recommend!" - Priya G. <small>Aesthetic</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Amazing experience!" - Rahul K. <small>Smile Design</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Painless RCT!" - Anita S. <small>Root Canal</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Best dental clinic!" - Vikram M. <small>Implants</small></span>
+            <span class="reviews-ticker-item"><i class="fas fa-star"></i> "Highly recommend!" - Priya G. <small>Aesthetic</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="section tooth-pattern-bg">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">Why Choose Us</h2>
+      <p class="section-subtitle animate-on-scroll">We are committed to providing exceptional dental care with a patient-first approach.</p>
+      <div class="features-grid">
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-user-md"></i></div>
+          <h4>Expert Doctors</h4>
+          <p>Our team of highly qualified and experienced dental professionals ensures you receive the best care possible.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-microscope"></i></div>
+          <h4>Advanced Technology</h4>
+          <p>State-of-the-art dental equipment and modern techniques for precise, comfortable, and effective treatments.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-heart"></i></div>
+          <h4>Patient-Centric Care</h4>
+          <p>We prioritize your comfort and well-being, ensuring a personalized treatment plan tailored to your needs.</p>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-calendar-plus"></i></div>
+          <h4>Easy Appointments</h4>
+          <p>Book your appointment online in just a few clicks. Flexible scheduling to fit your busy lifestyle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="section section-light tooth-pattern-bg">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">Our Services</h2>
+      <p class="section-subtitle animate-on-scroll">Comprehensive dental care services tailored to meet all your oral health needs.</p>
+      <div class="services-grid">
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-tooth"></i></div>
+          <h4>General Dentistry</h4>
+          <p>Routine check-ups, scaling, polishing, and preventive care to maintain optimal oral health.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-teeth-open"></i></div>
+          <h4>Aesthetic Dentistry</h4>
+          <p>Teeth whitening, veneers, bonding, and smile makeovers to enhance your natural beauty.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-magic"></i></div>
+          <h4>Smile Design</h4>
+          <p>Advanced digital smile design technology to create your perfect, confident smile.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-tooth"></i></div>
+          <h4>Full Mouth Rehabilitation</h4>
+          <p>Comprehensive treatment plans to restore full oral function and aesthetics.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-fill-drip"></i></div>
+          <h4>Dental Fillings</h4>
+          <p>Tooth-colored fillings and restorations that blend seamlessly with your natural teeth.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+        <div class="card service-card animate-on-scroll">
+          <div class="card-icon"><i class="fas fa-syringe"></i></div>
+          <h4>Root Canal Treatment</h4>
+          <p>Pain-free root canal treatments using advanced endodontic procedures and technology.</p>
+          <a href="services.html" class="btn btn-primary btn-sm mt-2">Book Now</a>
+        </div>
+      </div>
+      <div class="text-center mt-4 animate-on-scroll">
+        <a href="services.html" class="btn btn-primary">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOCTORS PREVIEW ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">Meet Our Doctors</h2>
+      <p class="section-subtitle animate-on-scroll">Our team of expert dental professionals is dedicated to your oral health.</p>
+      <div class="doctors-grid">
+        <div class="card doctor-card animate-on-scroll">
+          <div class="doctor-avatar"><img src="images/doctors/dr-aarav-sharma.jpg" alt="Dr. Aarav Sharma"></div>
+          <h4>Dr. Aarav Sharma</h4>
+          <p class="doctor-specialty">Aesthetic Dentistry</p>
+          <p class="doctor-info"><i class="fas fa-map-marker-alt"></i> Indore</p>
+          <p class="doctor-info"><i class="fas fa-briefcase"></i> 15+ Years Experience</p>
+          <div class="doctor-socials">
+            <a href="doctor-profile.html" aria-label="Profile"><i class="fas fa-user"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+          <a href="doctor-profile.html" class="btn btn-secondary btn-sm mt-2">View Profile</a>
+        </div>
+        <div class="card doctor-card animate-on-scroll">
+          <div class="doctor-avatar"><img src="images/doctors/dr-priya-verma.jpg" alt="Dr. Priya Verma"></div>
+          <h4>Dr. Priya Verma</h4>
+          <p class="doctor-specialty">Smile Design Specialist</p>
+          <p class="doctor-info"><i class="fas fa-map-marker-alt"></i> Indore</p>
+          <p class="doctor-info"><i class="fas fa-briefcase"></i> 12+ Years Experience</p>
+          <div class="doctor-socials">
+            <a href="doctor-profile.html" aria-label="Profile"><i class="fas fa-user"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+          <a href="doctor-profile.html" class="btn btn-secondary btn-sm mt-2">View Profile</a>
+        </div>
+        <div class="card doctor-card animate-on-scroll">
+          <div class="doctor-avatar"><img src="images/doctors/dr-rohan-nair.jpg" alt="Dr. Rohan Nair"></div>
+          <h4>Dr. Rohan Nair</h4>
+          <p class="doctor-specialty">Implant Prosthodontics</p>
+          <p class="doctor-info"><i class="fas fa-map-marker-alt"></i> Ujjain</p>
+          <p class="doctor-info"><i class="fas fa-briefcase"></i> 18+ Years Experience</p>
+          <div class="doctor-socials">
+            <a href="doctor-profile.html" aria-label="Profile"><i class="fas fa-user"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+          <a href="doctor-profile.html" class="btn btn-secondary btn-sm mt-2">View Profile</a>
+        </div>
+        <div class="card doctor-card animate-on-scroll">
+          <div class="doctor-avatar"><img src="images/doctors/dr-sneha-kapoor.jpg" alt="Dr. Sneha Kapoor"></div>
+          <h4>Dr. Sneha Kapoor</h4>
+          <p class="doctor-specialty">Endodontics (RCT)</p>
+          <p class="doctor-info"><i class="fas fa-map-marker-alt"></i> Ujjain</p>
+          <p class="doctor-info"><i class="fas fa-briefcase"></i> 10+ Years Experience</p>
+          <div class="doctor-socials">
+            <a href="doctor-profile.html" aria-label="Profile"><i class="fas fa-user"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+          <a href="doctor-profile.html" class="btn btn-secondary btn-sm mt-2">View Profile</a>
+        </div>
+      </div>
+      <div class="text-center mt-4 animate-on-scroll">
+        <a href="doctors.html" class="btn btn-primary">View All Doctors</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">What Our Patients Say</h2>
+      <p class="section-subtitle animate-on-scroll">Real stories from real patients who transformed their smiles with us.</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"The team at Dental Health Care transformed my smile completely. The staff was professional, caring, and made me feel comfortable throughout the treatment. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div>
+              <h5>Rahul Kumar</h5>
+              <small>Smile Design Patient</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"I was terrified of dental procedures, but the doctors here made my root canal treatment completely painless. The clinic is clean, modern, and very welcoming."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AS</div>
+            <div>
+              <h5>Anita Singh</h5>
+              <small>Root Canal Patient</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Got my dental implants done here and I couldn't be happier. The technology they use is top-notch and the results look completely natural. Thank you!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">VM</div>
+            <div>
+              <h5>Vikram Mehta</h5>
+              <small>Implant Patient</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 animate-on-scroll">
+        <a href="testimonials.html" class="btn btn-secondary">Read More Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BADGES ===== -->
+  <section class="section" style="padding:40px 0;">
+    <div class="container">
+      <div class="trust-badges animate-on-scroll">
+        <div class="trust-badge"><i class="fas fa-certificate"></i><span>Dental Council of India</span></div>
+        <div class="trust-badge"><i class="fas fa-award"></i><span>ISO 9001:2015</span></div>
+        <div class="trust-badge"><i class="fas fa-shield-alt"></i><span>NABH Accredited</span></div>
+        <div class="trust-badge"><i class="fas fa-trophy"></i><span>Best Dental Clinic 2025</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PATIENT PORTAL ===== -->
+  <section class="patient-portal-section section">
+    <div class="container">
+      <div class="portal-grid">
+        <div class="portal-info animate-on-scroll">
+          <h2>Patient Portal</h2>
+          <p>Access your treatment history, pay bills online, view appointment records, and manage your dental health journey — all in one secure place.</p>
+          <div class="portal-features">
+            <div class="portal-feature">
+              <i class="fas fa-file-medical"></i>
+              <span>View complete treatment history & records</span>
+            </div>
+            <div class="portal-feature">
+              <i class="fas fa-credit-card"></i>
+              <span>Pay bills online securely with multiple payment options</span>
+            </div>
+            <div class="portal-feature">
+              <i class="fas fa-calendar-check"></i>
+              <span>Manage upcoming appointments & reminders</span>
+            </div>
+            <div class="portal-feature">
+              <i class="fas fa-tooth"></i>
+              <span>Access personalized dental care plans & prescriptions</span>
+            </div>
+            <div class="portal-feature">
+              <i class="fas fa-comments"></i>
+              <span>Secure messaging with your dental care team</span>
+            </div>
+          </div>
+        </div>
+        <div class="portal-card animate-on-scroll">
+          <h3><i class="fas fa-user-lock"></i> Patient Login</h3>
+          <p class="portal-subtitle">Sign in to access your dental health dashboard</p>
+          <form id="portalLoginForm">
+            <div class="form-group">
+              <label>Patient ID / Email</label>
+              <input type="text" class="form-control" placeholder="Enter your patient ID or email" required>
+            </div>
+            <div class="form-group">
+              <label>Password</label>
+              <input type="password" class="form-control" placeholder="Enter your password" required>
+            </div>
+            <div class="portal-links">
+              <a href="#">Forgot Password?</a>
+              <a href="#">New Patient? Register</a>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:20px;"><i class="fas fa-sign-in-alt"></i> Sign In</button>
+            <div class="portal-divider">OR</div>
+            <a href="appointment.html" class="btn btn-secondary btn-block"><i class="fas fa-user-plus"></i> Book New Appointment</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG SECTION ===== -->
+  <section class="section section-light tooth-pattern-bg">
+    <div class="container">
+      <h2 class="section-title-decorated animate-on-scroll">Dental Health Blog</h2>
+      <p class="section-subtitle animate-on-scroll">Stay informed with the latest dental health tips, news, and expert insights from our team.</p>
+      <div class="blog-grid">
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image">
+            <span class="blog-card-category">Oral Hygiene</span>
+            <i class="fas fa-tooth"></i>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date"><i class="far fa-calendar"></i> June 12, 2026</div>
+            <h4>10 Daily Habits for Healthier Teeth and Gums</h4>
+            <p>Discover simple daily habits that can transform your oral health, from proper brushing techniques to the best foods for strong teeth.</p>
+            <a href="#" class="blog-card-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">AS</div>
+              <div class="blog-card-author-info">
+                <span>Dr. Aarav Sharma</span>
+                <small>Aesthetic Dentistry</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image">
+            <span class="blog-card-category">Smile Design</span>
+            <i class="fas fa-smile"></i>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date"><i class="far fa-calendar"></i> June 8, 2026</div>
+            <h4>Digital Smile Design: What to Expect</h4>
+            <p>Learn how digital smile design technology creates a preview of your new smile before treatment even begins, ensuring perfect results.</p>
+            <a href="#" class="blog-card-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">PV</div>
+              <div class="blog-card-author-info">
+                <span>Dr. Priya Verma</span>
+                <small>Smile Design</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image">
+            <span class="blog-card-category">Implants</span>
+            <i class="fas fa-teeth"></i>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date"><i class="far fa-calendar"></i> June 3, 2026</div>
+            <h4>Dental Implants vs. Bridges: Which is Right for You?</h4>
+            <p>Comparing dental implants and bridges — benefits, costs, recovery times, and long-term outcomes to help you make an informed decision.</p>
+            <a href="#" class="blog-card-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            <div class="blog-card-author">
+              <div class="blog-card-author-avatar">RN</div>
+              <div class="blog-card-author-info">
+                <span>Dr. Rohan Nair</span>
+                <small>Implant Prosthodontics</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 animate-on-scroll">
+        <a href="#" class="btn btn-primary">View All Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="animate-on-scroll">Ready for a Confident Smile?</h2>
+      <p class="animate-on-scroll">Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+      <a href="appointment.html" class="btn btn-white animate-on-scroll"><i class="fas fa-calendar-check"></i> Book a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER SIGNUP ===== -->
+  <section class="newsletter-section">
+    <div class="container">
+      <h3>Stay Updated with Dental Tips & Offers</h3>
+      <p>Subscribe to our newsletter for oral health tips and exclusive offers.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span>Dental</span><span>HealthCare</span></div>
+          <p class="footer-tagline">Your smile is our priority. We provide world-class dental care with a patient-first approach.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Us</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i> <a href="tel:+919667353232" class="click-to-call">+91 9667353232</a></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:18003093232" class="click-to-call">1800-309-3232</a></li>
+            <li><i class="fas fa-envelope"></i> care@dentalhealthcare.in</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Working Hours</h5>
+          <ul class="footer-contact">
+            <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sunday: 10:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>copyright@2026 hanvix.infotech</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING ELEMENTS ===== -->
+  <a href="https://wa.me/919667353232" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+
+  <!-- Accessibility Controls -->
+  <button class="accessibility-toggle" aria-label="Accessibility options">
+    <i class="fas fa-universal-access"></i>
+  </button>
+  <div class="accessibility-panel">
+    <button class="accessibility-btn" data-fontsize-btn="small" title="Small font" aria-label="Small font size">A-</button>
+    <button class="accessibility-btn active" data-fontsize-btn="normal" title="Normal font" aria-label="Normal font size">A</button>
+    <button class="accessibility-btn" data-fontsize-btn="large" title="Large font" aria-label="Large font size">A+</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
